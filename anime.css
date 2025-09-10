@@ -1,0 +1,214 @@
+.main{
+    border: 2px solid black;
+    width: 400px;
+    height: 400px;
+    padding: 10px;
+    margin-left: 540px;
+    margin-top: 50px;
+}
+
+.head{
+    border-radius: 200px 200px 0px 0px solid green;
+}
+.head{
+    background-color: rgb(27, 67, 0);
+    height: 90px;
+    width: 120px;
+    border-radius: 100px 100px 0px 0px;
+    position: absolute;
+    margin-left: 150px;
+    margin-top: 50px;
+}
+.eyes1{
+    background-color: rgb(255, 255, 255);
+    height: 10px;
+    width: 10px;
+    border-radius: 100px 100px 100px 100px;
+    position: absolute;
+    margin-left: 180px;
+    margin-top: 90px;
+}
+.eyes2{
+    background-color: rgb(255, 255, 255);
+    height: 10px;
+    width: 10px;
+    border-radius: 100px 100px 100px 100px;
+    position: absolute;
+    margin-left: 230px;
+    margin-top: 90px;
+}
+.stomach{
+    background-color: rgb(27, 67, 0);
+    height: 120px;
+    width: 120px;
+    border-radius: 35px 35px 35px 35px;
+    margin-left: 150px;
+    margin-top: 145px;
+}
+.lhand{
+    background-color: rgb(27, 67, 0);
+    height: 80px;
+    width: 15px;
+    border-radius: 10px 10px 10px 10px;
+    margin-left: 125px;
+    margin-top: -120px;
+}
+.rhand{
+    background-color: rgb(27, 67, 0);
+    height: 80px;
+    width: 15px;
+    border-radius: 10px 10px 10px 10px;
+    margin-left: 280px;
+    margin-top: -80px;
+}
+.lleg{
+    background-color: rgb(27, 67, 0);
+    height: 50px;
+    width: 15px;
+    border-radius: 0px 0px 10px 10px;
+    margin-left: 230px;
+    margin-top: 30px;
+}
+.rleg{
+    background-color: rgb(27, 67, 0);
+    height: 50px;
+    width: 15px;
+    border-radius: 0px 0px 10px 10px;
+    margin-left: 180px;
+    margin-top: -50px;
+}
+.dance{
+    text-align: center;
+}
+.main:hover .stomach {
+  animation: rotateStomach 2s infinite;
+  transform-origin: center;
+}
+@keyframes rotateStomach {
+  0%   { 
+    transform: rotate(0deg); 
+  }
+  100%  { 
+    transform: rotate(365deg); 
+  }
+}
+.main:hover .lhand {
+  animation: wavelhand 2s infinite;
+  transform-origin: top;
+}
+@keyframes wavelhand {
+  0%   { 
+    transform: rotate(0deg); 
+}
+  50%  { 
+    transform: rotate(35deg); 
+}
+  100%  { 
+    transform: rotate(0deg); 
+}
+}
+.main:hover .rhand {
+  animation: waverhand 2s infinite;
+  transform-origin: top;
+}
+@keyframes waverhand {
+  0%   { 
+    transform: rotate(0deg); 
+}
+  50%  { 
+    transform: rotate(-35deg); 
+}
+  100%  { 
+    transform: rotate(0deg); 
+
+}
+}
+.main:hover .lleg {
+  animation: waveleg 2s infinite;
+  transform-origin: top;
+}
+@keyframes waveleg {
+  0%   { 
+    transform: rotate(0deg); 
+}
+  50%  { 
+    transform: rotate(-25deg); 
+}
+  100%  { 
+    transform: rotate(0deg);
+
+}
+}
+.main:hover .rleg {
+  animation: waverleg 2s infinite;
+  transform-origin: top;
+}
+@keyframes waverleg {
+  0%   { 
+    transform: rotate(0deg); 
+}
+  50%  { 
+    transform: rotate(25deg); 
+}
+  100%  { 
+    transform: rotate(0deg); 
+}
+}
+.main:hover .head{
+animation : width 2s infinite;
+}
+
+@keyframes width {
+0%{
+width: 100px
+}
+50%{
+width:-350px;
+}
+100%{
+width:100px;
+}
+}
+.main:hover .eyes1{
+animation : eyes1 2s infinite;
+}
+@keyframes eyes1 {
+0%{
+transform: translateX(0px); 
+}
+50%{
+transform: translateX(10px);
+}
+100%{
+transform: translateX(0px);
+}
+}
+.main:hover .eyes2{
+animation : eyes2 2s infinite;
+}
+@keyframes eyes2 {
+0%{
+transform: translateX(0px);
+}
+50%{
+transform: translateX(10px);
+
+}
+100%{
+transform: translateX(0px);
+}
+}
+.main:hover .upper{
+animation : upp 2s infinite;
+}
+@keyframes upp {
+0%{
+transform: translateX(0px); 
+}
+50%{
+transform: translateX(10px);
+}
+100%{
+transform: translateX(0px);
+}
+}
